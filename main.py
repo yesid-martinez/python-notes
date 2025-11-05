@@ -12,3 +12,11 @@ print(type(integer_num))
 print(type(float_num))
 print(type(boolean_value))
 print(type(list_items))
+
+# Replace (String method)
+new_multi_string = multi_line_string.replace("multi-line", "replace")
+print(new_multi_string)
+
+# Lower & Upper cases (String methods)
+print(string.lower())
+print(string.upper())
