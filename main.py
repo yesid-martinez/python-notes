@@ -6,3 +6,9 @@ integer_num = 1
 float_num = 1.5
 boolean_value = True
 list_items = [1, 2, 3, 4, 5]
+
+print(type(string).__name__)
+print(type(integer_num))
+print(type(float_num))
+print(type(boolean_value))
+print(type(list_items))
