@@ -26,3 +26,5 @@ print(list_items[1:]) # From index 1 to end
 print(list_items[:3 + 1]) # From start to index 3
 print(list_items[::2]) # Every second item starting from index 0
 print(list_items[1::2]) # Every second item starting from index 1
+print(list_items[-1]) # Last item
+print(list_items[::-1]) # Reversed list
