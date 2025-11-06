@@ -50,3 +50,50 @@ print(keys["key3"]) # Accessing duplicate key
 
 keys["key4"] = "value5" # Adding new key-value pair
 print(keys["key4"])
+
+# Sets
+# Dont allow duplicate values
+# Can include numbers, strings, tuples, but not lists or other sets
+
+items = {1, 2, 3, 3}
+second_items= {"a", "b"}
+print(items)
+
+empty_set = set() # Correct way to create an empty set
+empty_set.add("item1")
+print(empty_set)
+
+second_items = {3, 4, 5}
+
+# Union
+print(items | second_items)
+print(items.union(second_items)) # Same as above
+
+# Intersection
+print(items & second_items)
+print(items.intersection(second_items))
+
+# Difference
+a = {1, 2, 3, 4}
+b = {3, 4, 5}
+
+# Elements in a but not in b and vice versa
+print(a - b)  # {1, 2}
+print(b - a)  # {5}
+print(a.difference(b))  # {1, 2}
+
+# Simmetric Difference
+
+print(a ^ b)  # {1, 2, 5}
+print(a.symmetric_difference(b))  # {1, 2, 5}
+
+# Subset and Superset
+a = {1, 2}
+b = {1, 2, 3}
+print(a.issubset(b))  
+print(b.issuperset(a))
+
+# Sorting a set
+unsorted_set = {5, 2, 9, 1}
+sorted_list = sorted(unsorted_set) # Returns a list
+print(sorted_list) 
