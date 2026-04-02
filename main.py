@@ -5,10 +5,12 @@
 
 # import data_types # Import all
 # from data_types import show_data_types # Import specific function
-from data_types import show_data_types as sdt # Import with alias
+# from data_types import show_data_types as sdt # Import with alias
+
+from utils import boolean_casting as bc
 
 def main():
-    # sdt()
+    bc(None)
 
 # Standard industry pattern 
 if __name__ == "__main__":

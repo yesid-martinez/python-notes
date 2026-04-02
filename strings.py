@@ -9,6 +9,13 @@ def concat(age):
     # Code will have to explicitly convert the integer to a string; python cannot do it automatically
 
 def replication(data, quant):
-
     # str can be multiplied by an integer to repeat the string
     print(data * quant)
+
+def extract(string, start, end = None): # None default value  means it will go to the end of the string if not provided    
+    if end is None:
+        print(string[start])
+        # Indexing: Extracts a single character at the specified index
+    else:
+        print(string[start:end])
+        # Slicing (Range): Extracts a substring from index start to end-1

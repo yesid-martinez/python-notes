@@ -13,7 +13,7 @@ def show_data_types():
     print("Boolean:", boolean_value)
 
 # Global level of the module. It will be executed when the module is imported or run directly.
-# print("Hellooooooo, World!") # Bad practice!
+# print("Bad practice! Global level code.")
 
 if __name__ == "__main__":
     print("This will only be printed if the module is run directly.")
