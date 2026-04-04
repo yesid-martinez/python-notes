@@ -9,9 +9,10 @@ def boolean_casting(value: bool):
     # Boolean values can be converted to numbers. True is converted to 1 and False is converted to 0.
     print(int(bool(value)))
 
-def length(data):
-    # built-in function that returns the number of items in an object.
-    print(len(data))
-    # It works with any object that has a length, such as strings, lists, tuples, dictionaries, etc.
+def absolute(value):
+    # Returns the absolute value of a number. The argument may be an integer, a floating point number, or an object implementing __abs__() method.
+    print(abs(value))
 
-# Pending tuples, sets, dictionaries, ranges, bytes, bytearrays, memoryviews, frozensets, etc.
+def round_function(value, ndigits=None):
+    # Rounds a number to a given precision in decimal digits (default 0 digits). The result is a floating point number.
+    print(round(value, ndigits))

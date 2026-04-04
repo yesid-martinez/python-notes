@@ -19,3 +19,8 @@ def extract(string, start, end = None): # None default value  means it will go t
     else:
         print(string[start:end])
         # Slicing (Range): Extracts a substring from index start to end-1
+        # It works for collections like lists and tuples as well
+
+def upper_lower(string):
+    print(string.upper()) 
+    print(string.lower())
