@@ -12,6 +12,9 @@ def show_data_types():
     print("Float:", float_num)
     print("Boolean:", boolean_value)
 
+def data_type(data):
+    print(type(data))
+
 # Global level of the module. It will be executed when the module is imported or run directly.
 # print("Bad practice! Global level code.")
 

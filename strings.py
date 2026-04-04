@@ -24,3 +24,12 @@ def extract(string, start, end = None): # None default value  means it will go t
 def upper_lower(string):
     print(string.upper()) 
     print(string.lower())
+
+def replace_string():
+    # Multi-line string
+    multi_line_string = """This is a multi-line string.
+    It can span multiple lines.
+    It preserves line breaks and indentation."""
+
+    new_multi_string = multi_line_string.replace("multi-line", "replace")
+    print(new_multi_string)

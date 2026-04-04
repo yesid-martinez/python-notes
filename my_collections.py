@@ -1,6 +1,12 @@
 lst = [3, 1, 4, 1, 5, 9]
 tupl = (3, True, 4, False, 5, 9)
 string = "Hello, World!"
+keys = {
+    "key1": "value1",
+    "key2": "value2",
+    "key3": "value3",
+    "key3": "value4"  # Duplicate key; will overwrite previous "key3"
+}
 
 def construction():
     l = list(string)     # ['H', 'e', 'l', 'l', 'o', ',', ' ', 'W', 'o', 'r', 'l', 'd', '!']
@@ -105,3 +111,58 @@ def transformation():
 
     # sorted(iterable, key=function) - Sort by function
     print(sorted(lst, key=square)) # Applies a function to each element as sorting criteria (does not modify the original list)
+
+def sets():
+    # Can include numbers, strings, tuples, but not lists or other sets
+
+    items = {1, 2, 3, 3} # Duplicate value will be ignored; items will be {1, 2, 3}
+    second_items = {"a", "b"}
+
+    empty_set = set() # Correct way to create an empty set
+    empty_set.add("item1") # Add element to the set
+
+    second_items = {3, 4, 5}
+
+    # Union
+    print(items | second_items)
+    items.union(second_items) # Same as above
+
+    # Intersection - Elements common to both sets
+    print(items & second_items)
+    items.intersection(second_items) # Same as above
+
+    # Difference - Elements in a but not in b and vice versa
+    a = {1, 2, 3, 4}
+    b = {3, 4, 5}
+    print(a - b)  # {1, 2}
+    print(b - a)  # {5}
+    print(a.difference(b))  # {1, 2} - Same as above
+    print(b.difference(a))  # {5} - Same as above
+
+    # Simmetric Difference - Elements in either a or b but not in both
+    print(a ^ b)  # {1, 2, 5}
+    a.symmetric_difference(b)  # {1, 2, 5} - Same as above
+
+    # Subset and Superset
+    a = {1, 2}
+    b = {1, 2, 3}
+    print(a.issubset(b)) # True, because all elements of a are in b  
+    print(b.issubset(a)) # False, because not all elements of b are in a
+    print(b.issuperset(a)) # True, because b contains all elements of a
+
+def dicts():
+    print(keys)
+    print(keys["key2"]) # Accesing single value
+    print(keys.keys()) # Accessing all keys
+    print(keys.values()) # Accessing all values
+    print(keys.items()) # Accessing all key-value pairs
+    print("Finished")
+
+    keys["key2"] = "new_value" 
+    print(keys)
+
+    print(keys["key3"]) # Accessing duplicate key
+    # Access the most recently assigned value for "key3"
+
+    keys["key4"] = "value5" # Adding new non-existent key-value pair 
+    print(keys)

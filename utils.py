@@ -1,6 +1,3 @@
-def data_type(data):
-    print(type(data))
-
 def boolean_casting(value: bool):
     # The following values are considered False in a boolean context:
     # None, False, 0 (zero of any numeric type), 0.0 (zero float), 0j (zero complex), empty sequences and collections (e.g., '', [], (), {}, set())
