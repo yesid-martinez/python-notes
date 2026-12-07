@@ -4,15 +4,16 @@
 
 
 # import data_types # Import all
-# from data_types import show_data_types # Import specific function
-# from data_types import show_data_types as sdt # Import with alias
+# from data_types import data_type # Import specific functions
+# from data_types import data_type as dt # Import with alias
 
-from my_collections import sets, dicts
-
+# from my_collections import sets, dicts
+from operations import division_operations as div_ops
 def main():
-    # sets()
-    dicts()
+#     # sets()
+#     dicts()
+    div_ops()
 
-# Standard industry pattern 
+# # Standard industry pattern 
 if __name__ == "__main__":
     main()
